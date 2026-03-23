@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+backend/wallets/
+backend/MyTokens/*/
+!backend/MyTokens/.gitkeep
+*.log
+.DS_Store
